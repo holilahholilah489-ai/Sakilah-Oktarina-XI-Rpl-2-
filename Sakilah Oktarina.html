@@ -1,0 +1,46 @@
+<html lang="en">
+      <head>
+      
+      </head>
+      <body>
+  <h1>MASUKAN BARANG PENJUALAN</h1>
+  
+     <from action="" method="POST" enctype="multipart/form-data">
+        
+         <label for="">Nama Produk:</label>
+         <label for=""><h4>Contoh : Kipas Angin Advance</h4></label>
+         <input type="text" name="nama_produk"required>
+         <br>
+         
+         <label for="">Kategori Barang</label>
+         <select>
+         <option disabled selected>Pilih Kategori</option> <!-- <- opsi default -->
+            <option value="Elektronik">Elektronik</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Kecantikan">Kecantikan</option>
+            <option value="Pakaian">Pakaian</option>
+            <option value="Seragam">Seragam</option>
+            <option value="Buku">Buku<!option>
+        </select>
+        
+        <label>Gambar:</label>
+        <input type="file" name="gambar" required>
+        <br><br>
+        
+        <label> Harga: </label>
+        <input type="number" name="harga" required>
+        <br><br>
+        
+        
+        <label for="">Deskripsi:</label><br>
+        <textarea name="deskripsi" required></textarea>
+        <br><br>
+        
+        <label for="">stok</label>
+        <input type="number" name="stok" required>
+        <br><br>
+        
+        <button type="submit" name="submit">Tambah Produk</button>
+</form>
+</body>
+</html>
